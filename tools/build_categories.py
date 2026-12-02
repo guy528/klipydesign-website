@@ -31,7 +31,7 @@ CATEGORIES = [
     },
     {
         "slug": "lighting", "num": "02", "name": "Lighting", "short": "Lighting",
-        "color": "yellow", "ink": "#111111", "art": "dark",
+        "color": "yellow", "ink": "#111111", "art": "anim",
         "intro": "Desk, floor and portable lights where the form, the optics and the heat path are designed together.",
         "types": ["Desk & task lamps", "Floor lamps", "Portable & rechargeable lights", "Smart lighting", "Outdoor fixtures"],
         "points": [

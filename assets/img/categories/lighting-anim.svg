@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" stroke="#111111" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Desk lamp: only the arms move. The lower arm sways on the base pivot, the upper arm counter-sways on the elbow,
+       and the head nods on its joint, so the lamp gently "looks around". Base stays still. -->
+  <style>
+    .a{transform-box:view-box;animation:3.6s ease-in-out infinite alternate}
+    .lower{transform-origin:180px 310px;animation-name:lower}
+    .upper{transform-origin:150px 190px;animation-name:upper}
+    .head{transform-origin:250px 110px;animation-name:head}
+    @keyframes lower{from{transform:rotate(-3deg)}to{transform:rotate(4deg)}}
+    @keyframes upper{from{transform:rotate(5deg)}to{transform:rotate(-6deg)}}
+    @keyframes head{from{transform:rotate(-4deg)}to{transform:rotate(6deg)}}
+    @media (prefers-reduced-motion:reduce){.a{animation:none}}
+  </style>
+  <path d="M130 320h100"/>
+  <path d="M180 320v-10"/>
+  <circle cx="180" cy="310" r="6"/>
+  <g class="a lower">
+    <path d="M180 310L150 190"/>
+    <g class="a upper">
+      <path d="M150 190L250 110"/>
+      <circle cx="150" cy="190" r="8"/>
+      <g class="a head">
+        <path d="M235 95l60 -20l40 75l-55 25z"/>
+        <path d="M300 175l40 120M282 182l-20 120" stroke-dasharray="6 8"/>
+        <circle cx="250" cy="110" r="8"/>
+      </g>
+    </g>
+  </g>
+</svg>

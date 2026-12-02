@@ -569,7 +569,7 @@ a.pcard__panel{display:grid;text-decoration:none;color:var(--ink)}
 @media (prefers-reduced-motion:reduce){.glow-shape img{animation:none}}
 
 /* the kitchen icon animates itself (coffee pouring), so no extra float/glow */
-.glow-shape img[src*="kitchen-anim"]{animation:none}
+.glow-shape img[src*="kitchen-anim"],.glow-shape img[src*="lighting-anim"]{animation:none}
 
 
 /* ================= Homepage: video header, capabilities, works gallery ================= */

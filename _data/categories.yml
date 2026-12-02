@@ -11,7 +11,7 @@
   name: Lighting
   color: yellow
   ink: "#111111"
-  art: dark
+  art: anim
   shape: "50% 50% 0 0"
 
 - slug: defense
