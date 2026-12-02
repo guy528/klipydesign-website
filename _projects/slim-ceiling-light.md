@@ -9,7 +9,7 @@ year: 2016
 tagline: "A thin disc of soft, even light that sits close to the ceiling"   # one short line for the homepage gallery
 summary: "A slim, flush-mounted LED ceiling light that gives an even, glare-free glow from a thin polycarbonate diffuser."
 materials: "Polycarbonate (PC)"
-cover: /assets/img/projects/slim-ceiling-light/cover.jpg
+cover: /assets/img/projects/slim-ceiling-light/cover-2.jpg
 cover_alt: "Slim round LED ceiling light by KLIPYDESIGN with a dark textured rim and glowing diffuser"
 photo: true                  # true = real photos fill the coloured panels
 gallery:
