@@ -1,4 +1,4 @@
-# The five product categories. "slug" is the web address (klipydesign.com/<slug>/).
+# The six product categories. "slug" is the web address (klipydesign.com/<slug>/).
 # Use one of these slugs in the "category:" line of a project file.
 - slug: kitchen
   name: Kitchen products
@@ -34,3 +34,10 @@
   ink: "#fff"
   art: light
   shape: "0 0 50% 0"
+
+- slug: everyday-things
+  name: EveryDay Things
+  color: orange
+  ink: "#111111"
+  art: dark
+  shape: "50% 0 50% 0"

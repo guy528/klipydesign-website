@@ -4,7 +4,7 @@
 # That name becomes the address: klipydesign.com/projects/smart-kettle/
 
 title: Smart Kettle
-category: kitchen          # kitchen, lighting, defense, packaging or consumer-electronics
+category: kitchen          # kitchen, lighting, defense, packaging, consumer-electronics or everyday-things
 type: "Electric kettle"
 order: 6                   # position in lists (1 = first)
 featured: false            # true = also show in "Selected works" on the homepage (max 5 shown)

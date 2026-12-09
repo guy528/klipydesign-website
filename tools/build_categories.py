@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-Builds the five category pages. The project cards on each page are NOT set here: they come
+Builds the six category pages. The project cards on each page are NOT set here: they come
 automatically from the project files in the _projects folder (see ADDING-PROJECTS.md).
 
-Builds the five category pages (kitchen/, lighting/, ...) from the data below.
+Builds the six category pages (kitchen/, lighting/, ...) from the data below.
 
 Edit the CATEGORIES list (names, text, products), then run from the repository root:
 
@@ -73,9 +73,20 @@ CATEGORIES = [
             ("Assembly that scales", "Snap-fits, screws and seals planned for fast, repeatable assembly."),
         ],
     },
+    {
+        "slug": "everyday-things", "num": "06", "name": "EveryDay Things", "short": "Everyday",
+        "color": "orange", "ink": "#111111", "art": "dark",
+        "intro": "The small objects people reach for every day at home, at work and on the go — designed to be simple, friendly and built to take daily use.",
+        "types": ["Home & household products", "Personal accessories", "Office & desk items", "Gifts & lifestyle products", "Tools & gadgets"],
+        "points": [
+            ("Simple to use", "Clear, intuitive forms that need no instructions and feel right in the hand."),
+            ("Made for daily life", "Materials, finishes and mechanisms chosen to stay good-looking after years of use."),
+            ("Priced to sell", "Part count, tooling and assembly planned to hit the retail price from the start."),
+        ],
+    },
 ]
 
-SHAPES = ["0 0 0 50%", "50% 50% 0 0", "0 50% 0 0", "50%", "0 0 50% 0"]
+SHAPES = ["0 0 0 50%", "50% 50% 0 0", "0 50% 0 0", "50%", "0 0 50% 0", "50% 0 50% 0"]
 CARD_SHAPES = ["0 0 140px 0", "140px 140px 0 0", "24px", "0 140px 0 0", "50% 50% 24px 24px", "140px 0 0 0"]
 
 HEADER = '''<a class="skip" href="#main">Skip to content</a>

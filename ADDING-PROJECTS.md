@@ -34,7 +34,7 @@ Photo tips:
 2. Go into the `_projects` folder → **Add file → Create new file**.
 3. Name it `smart-kettle.md` (lower case, dashes, ending in `.md`).
 4. Paste the template and change the details:
-   - `category` must be one of: `kitchen`, `lighting`, `defense`, `packaging`, `consumer-electronics`.
+   - `category` must be one of: `kitchen`, `lighting`, `defense`, `packaging`, `consumer-electronics`, `everyday-things`.
    - `cover` and `gallery` paths must match the photos you uploaded in Step 1.
    - Keep the `---` lines at the top and bottom of the details block exactly as they are.
 5. Below the second `---`, write the story. Lines starting with `## ` become headings.
