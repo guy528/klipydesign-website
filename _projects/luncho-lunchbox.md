@@ -1,7 +1,7 @@
 ---
 # Project details: edit the text after each colon
 title: Luncho Lunchbox
-category: kitchen            # kitchen, lighting, defense, packaging or consumer-electronics
+category: everyday-things            # kitchen, lighting, defense, packaging or consumer-electronics
 type: "Lunchbox"
 order: 25                    # position in lists (0 = first)
 featured: false              # true = show in "Selected works" on the homepage
