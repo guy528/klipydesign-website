@@ -26,7 +26,7 @@ placeholder: false
 
 ## The product
 
-Care-it is a self-watering spike for potted plants, shaped like a carrot. Push it into the soil, pour water in through the leafy top, and it slowly releases moisture to the roots, so your plants stay watered while you are away. The leaves also work as a gauge: they float on the water inside and sink lower as the reservoir empties, so a quick look tells you when it is time to refill. Designed in plastic for Peleg Design.
+Care-it is a self-watering spike for potted plants, shaped like a carrot. Push it into the soil, pour water in through the leafy top, and it slowly releases moisture to the roots, so your plants stay watered while you are away. The leaves also work as a gauge: they sit lower as the reservoir empties, so a quick look tells you when it is time to refill. Designed in plastic for Peleg Design.
 
 ## Key features
 
