@@ -20,7 +20,7 @@ gallery:
   - image: /assets/img/projects/floating-gps-cable-mount/mount-side-view.jpg
     caption: The mount on its own — buoyant EVA body with a polyamide clip plate
     wide: true
-  - image: /assets/img/projects/floating-gps-cable-mount/concept-sketch.jpg
+  - image: /assets/img/projects/floating-gps-cable-mount/concept-sketch-full.jpg
     caption: Concept sketch — form, silhouette and surface finish studies
     wide: true
 placeholder: false
